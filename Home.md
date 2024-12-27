@@ -213,9 +213,3 @@ The **Retail Customer Behavior Analysis** project provides retailers with powerf
 3. The content will be displayed in a readable format on GitHub, providing the structure and details for setting up, using, and contributing to the project.
 
 This **structured, well-formatted Wiki** will help any users visiting your repository to understand the project setup, data schema, SQL queries, and more! Let me know if you need any adjustments.
-
----
-
-This Wiki page is now structured with all the necessary sections (Overview, Business Problem, Data Tables, SQL Queries, Setup & Installation, Contributing, License, FAQ, and Conclusion). It should provide clear guidance on how to use the project and contribute to it.<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Here’s how you can create a structured and formatted <strong>Wiki Page</strong> for the <strong>Retail Customer Behavior Analysis</strong> project on GitHub, following Markdown formatting. This page can be directly used in the GitHub Wiki section.</p>
