@@ -1,5 +1,3 @@
----
-
 ## Contact Information
 
 - **Project Maintainer**: [Arpit Sehgal](https://github.com/SehgalArpit)
