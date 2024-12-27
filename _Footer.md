@@ -14,22 +14,4 @@
 
 ---
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-## Contributions
-
-We welcome contributions to improve the project. Feel free to fork and create pull requests.
-
----
-
-## Acknowledgments
-
-Special thanks to the open-source community and contributors who made this project possible.
-
----
-
 ### Created with ❤️ by [Arpit Sehgal](https://github.com/SehgalArpit)
