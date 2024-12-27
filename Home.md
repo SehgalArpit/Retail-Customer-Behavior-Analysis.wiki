@@ -80,6 +80,8 @@ SELECT
     (SELECT COUNT(*) FROM Transactions) AS Transaction_Count,
     (SELECT COUNT(*) FROM ProductCategory) AS ProductCategory_Count;
 
+---
+
 # Setup & Installation
 
 ## Prerequisites
@@ -93,6 +95,7 @@ SELECT
 ```bash
 git clone https://github.com/SehgalArpit/Retail-Customer-Behavior-Analysis.git
 
+---
 
 ### How to use the above code:
 
