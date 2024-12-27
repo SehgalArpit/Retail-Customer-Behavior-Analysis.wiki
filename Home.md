@@ -70,7 +70,7 @@ Contains information about product categories and sub-categories.
 
 This section includes several SQL queries that can help answer business questions related to the retail store's operations.
 
-### 1. **Total Number of Rows in Each Table**
+### **Sample Query**
 
 This query counts the number of rows in each of the three tables:
 
@@ -79,4 +79,26 @@ SELECT
     (SELECT COUNT(*) FROM Customer) AS Customer_Count,
     (SELECT COUNT(*) FROM Transactions) AS Transaction_Count,
     (SELECT COUNT(*) FROM ProductCategory) AS ProductCategory_Count;
+
+# Setup & Installation
+
+## Prerequisites
+
+- A **relational database management system** (e.g., SQL Server, MySQL, PostgreSQL).
+- **Dataset**: The dataset containing customer, transaction, and product category information should be available in your database.
+
+## Installation Steps
+
+### Clone the Repository:
+```bash
+git clone https://github.com/SehgalArpit/Retail-Customer-Behavior-Analysis.git
+
+
+### How to use the above code:
+
+1. **Copy the above Markdown code** to a file called `README.md` or `index.md`.
+2. **Create a Wiki Page** in your GitHub repository by navigating to the Wiki section and then creating a new page with the Markdown content.
+3. The content will be displayed in a readable format on GitHub, providing the structure and details for setting up, using, and contributing to the project.
+
+This **structured, well-formatted Wiki** will help any users visiting your repository to understand the project setup, data schema, SQL queries, and more! Let me know if you need any adjustments.
 
