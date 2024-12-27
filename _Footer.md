@@ -10,7 +10,7 @@
 ## Follow Us
 
 - **GitHub**: [Retail Customer Behavior Analysis Repository](https://github.com/SehgalArpit/retail-customer-behavior-analysis)
-- **LinkedIn**: [Your LinkedIn Profile](www.linkedin.com/in/arpitsehgal987)
+- **LinkedIn**: www.linkedin.com/in/arpitsehgal987
 
 ---
 
